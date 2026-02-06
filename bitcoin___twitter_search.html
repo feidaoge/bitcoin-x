@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bitcoin / Twitter Search</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2em;
+        }
+        .header p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+        .header-link {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+        }
+        .header-link:hover {
+            text-decoration: underline;
+        }
+        .feed-meta {
+            color: #999;
+            font-size: 0.9em;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+        .feed-items {
+            display: grid;
+            gap: 20px;
+        }
+        .feed-item {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border-left: 4px solid #667eea;
+        }
+        .feed-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .feed-item h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+            line-height: 1.4;
+        }
+        .feed-item-link {
+            color: #667eea;
+            text-decoration: none;
+            word-break: break-all;
+            display: inline-block;
+            margin-bottom: 10px;
+            font-size: 0.95em;
+        }
+        .feed-item-link:hover {
+            text-decoration: underline;
+        }
+        .feed-item-meta {
+            color: #999;
+            font-size: 0.85em;
+            margin-top: 10px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .feed-item-description {
+            color: #555;
+            margin-top: 12px;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            font-size: 0.9em;
+        }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .header { padding: 20px; }
+            .header h1 { font-size: 1.5em; }
+            .feed-item { padding: 15px; }
+            .feed-item h3 { font-size: 1.1em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>bitcoin / Twitter Search</h1>
+            <p>bitcoin / Twitter Search</p><a href="https://x.com/search?q=bitcoin" class="header-link" target="_blank">https://x.com/search?q=bitcoin</a><div class="feed-meta">📊 共 50 条内容 | 📅 2/5/2026, 8:43:29 PM</div>
+        </div>
+        <div class="feed-items">
+            <div class="feed-item">
+                <h3>#Trump #Epstein #Crypto #Bitcoin</h3>
+                <a href="https://x.com/JacobB60251/status/2019631020983873674" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">#Trump #Epstein #Crypto #Bitcoin— Canuckjake 🇨🇦 (@JacobB60251) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@TheBTCTherapist @GrantCardone If Bitcoin doesn’t go as planned … 😬</h3>
+                <a href="https://x.com/MoVanCrypto777/status/2019631008417534234" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">@TheBTCTherapist @GrantCardone If Bitcoin doesn’t go as planned … 😬— Mo (@MoVanCrypto777) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@ImCryptOpus huge for bitcoin.</h3>
+                <a href="https://x.com/remiaxyz/status/2019630999957827687" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">@ImCryptOpus huge for bitcoin.— Remia (@remiaxyz) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@Scaramucci He ran on crypto and bitcoin pumping his entire term…you do realize that right? “The crypto president” as he called himself</h3>
+                <a href="https://x.com/topher2825/status/2019630996891763067" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">@Scaramucci He ran on crypto and bitcoin pumping his entire term…you do realize that right? “The crypto president” as he called himself— Ð~Panda (@topher2825) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>In all honesty, What do you think max pain is from here on Bitcoin?</h3>
+                <a href="https://x.com/TraderSteve_/status/2019630995390230947" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">In all honesty,What do you think max pain is from here on Bitcoin?— Trader Steve 🐺 (@TraderSteve_) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>GM #Web3 Family!! Worst day for BITCOIN since #FTX Collapse, Stay safe and don't Panic Sell! pic.x.com/JUOJQBRwpV</h3>
+                <a href="https://x.com/DRGN_Web3/status/2019630992831795696" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">GM #Web3 Family!!Worst day for BITCOIN since #FTX Collapse, Stay safe and don't Panic Sell! pic.x.com/JUOJQBRwpV— Prahlad_Web3 (@DRGN_Web3) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>Interesting metric. Recent data from Glassnode and Bitwise shows Bitcoin's MVRV Z-Score at historic lows, signaling extreme undervaluation—lower than in 2022 when BTC was around $29K. This aligns with a ~40% drawdown from recent peaks, per Galaxy Research. Potential rebound sign.</h3>
+                <a href="https://x.com/NjovuSaul/status/2019630987140030557" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">Interesting metric. Recent data from Glassnode and Bitwise shows Bitcoin's MVRV Z-Score at historic lows, signaling extreme undervaluation—lower than in 2022 when BTC was around $29K. This aligns with a ~40% drawdown from recent peaks, per Galaxy Research. Potential rebound sign.— WealthWithCrypto (</div>
+            </div>
+            <div class="feed-item">
+                <h3>El auge de Bitcoin y otras criptomonedas responde a la inflación en EE.UU. La volatilidad y adopción digital cambian el panorama financiero. ¿Te preocupa tu poder adquisitivo? 🤔�venezuela-news.com/bitcoin-cripto…B2 #Bitcoin #Criptomonedas #Inflación #EEUpic.x.com/ATvTC4ar9l9l</h3>
+                <a href="https://x.com/eliezer202500/status/2019630978428240176" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">El auge de Bitcoin y otras criptomonedas responde a la inflación en EE.UU. La volatilidad y adopción digital cambian el panorama financiero. ¿Te preocupa tu poder adquisitivo? 🤔�venezuela-news.com/bitcoin-cripto…B2 #Bitcoin #Criptomonedas #Inflación #EEUpic.x.com/ATvTC4ar9l9l— norelysm10 (@eliezer2</div>
+            </div>
+            <div class="feed-item">
+                <h3>Is This the Beginning of a New Crypto Winter? Bitcoin is down. Altcoins are bleeding. The timeline is full of FUD. But here’s the part most people ignore 👇 Over $19 BILLION got liquidated in a single day in 2025 — one of the biggest liquidation events in crypto history. This</h3>
+                <a href="https://x.com/Ariest_slank/status/2019630975614087333" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">Is This the Beginning of a New Crypto Winter?Bitcoin is down.Altcoins are bleeding.The timeline is full of FUD.But here’s the part most people ignore 👇Over $19 BILLION got liquidated in a single day in 2025 — one of the biggest liquidation events in crypto history.This— vernalta.ink🐰 (@Ariest_slan</div>
+            </div>
+            <div class="feed-item">
+                <h3>@davidfrum Bitcoin hodlers aren't worried about anything....the blockchain was designed to resist manipulation by centralized institutions; in fact, that's what it was designed to do. BTW - Hodlers hodl, by definition.</h3>
+                <a href="https://x.com/PhuckTrump2020/status/2019630959654760638" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">@davidfrum Bitcoin hodlers aren't worried about anything....the blockchain was designed to resist manipulation by centralized institutions; in fact, that's what it was designed to do. BTW - Hodlers hodl, by definition.— Patience-Strong (@PhuckTrump2020) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@stoolpresidente All in Bitcoin Testnet or gtfo IMO altquick.com/exchange/marke…</h3>
+                <a href="https://x.com/bayareacoins/status/2019630948774539586" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">@stoolpresidente All in Bitcoin Testnet or gtfo IMO altquick.com/exchange/marke…— Steven Steiner (@bayareacoins) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@brandonturp Bitcoin Fundamentals 😂😂😂 … there is no such animal 🦒 ‼️‼️‼️‼️🤔</h3>
+                <a href="https://x.com/LeAwesomeBob/status/2019630944962191641" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:35</div><div class="feed-item-description">@brandonturp Bitcoin Fundamentals 😂😂😂 … there is no such animal 🦒 ‼️‼️‼️‼️🤔— Bob (@LeAwesomeBob) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@Helixcopter2 @franzensfuss @MauriceHoefgen Darauf habe ich nur gewartet, also ist Bitcoin jetzt auch rechts😂 ihr Almans seid so fertig mit der Welt</h3>
+                <a href="https://x.com/kafkaesk1901/status/2019623018587426953" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@Helixcopter2 @franzensfuss @MauriceHoefgen Darauf habe ich nur gewartet, also ist Bitcoin jetzt auch rechts😂 ihr Almans seid so fertig mit der Welt— Kafkaesk1901 (@kafkaesk1901) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@gh0stee @Bitcoin @solana @BitcoinNews @BitcoinMagazine @cz_binance @toly @AxiomExchange pic.x.com/ihQagkpEAm</h3>
+                <a href="https://x.com/Njjbb_/status/2019623014363722031" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@gh0stee @Bitcoin @solana @BitcoinNews @BitcoinMagazine @cz_binance @toly @AxiomExchange pic.x.com/ihQagkpEAm— Galahad. (@Njjbb_) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@JLRINVESTIGATES U R The best Isn’t it interesting The Randsom note asked for Bitcoin which is crashing and the kidnappers pot of gold is turning to shit Crime doesn’t pay I hope they drop Nancy off at the nearest hospital</h3>
+                <a href="https://x.com/SKINbyv/status/2019623014673928526" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@JLRINVESTIGATES U R The best Isn’t it interesting The Randsom note asked for Bitcoin which is crashing and the kidnappers pot of gold is turning to shitCrime doesn’t payI hope they drop Nancy off at the nearest hospital— Veronica Taylor (@SKINbyv) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>Fight for freedom, American greatness and the greatness of Americans.&nbsp; Bitcoin</h3>
+                <a href="https://x.com/Ma1973sk/status/2019623011742281977" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">Fight for freedom, American greatness and the greatness of Americans.&nbsp; Bitcoin— Satoshi’s Weenis (@Ma1973sk) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@BTC_broo @TylerSCrypto The best play in this market is to go long Doodles (the new crypto) and short Bitcoin. pic.x.com/RKpuHpTYJl</h3>
+                <a href="https://x.com/rebelyeller111/status/2019622998664446161" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@BTC_broo @TylerSCrypto The best play in this market is to go long Doodles (the new crypto) and short Bitcoin. pic.x.com/RKpuHpTYJl— bitcoin4life (@rebelyeller111) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@TSLA_Bitcoin Tesla!!!</h3>
+                <a href="https://x.com/pluesea2/status/2019622998534418498" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@TSLA_Bitcoin Tesla!!!— Always Dreamer (@pluesea2) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>“It’s a pretty strong business model if you want to work out the math as long as Bitcoin goes up 1.25% a year the company can pay the dividend forever” Very strong business model! @saylor That being said, I can think of 1 potential flaw… pic.x.com/zgwd2lupTw</h3>
+                <a href="https://x.com/GregIsKitty/status/2019622997972164847" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">“It’s a pretty strong business model if you want to work out the math as long as Bitcoin goes up 1.25% a year the company can pay the dividend forever”Very strong business model! @saylor That being said, I can think of 1 potential flaw… pic.x.com/zgwd2lupTw— GregisKitty (@GregIsKitty) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@dotkrueger @JoeCarlasare Martingale Bitcoin @jamieMiner9 @TOMWYNNS @OHare888 @MichaelKantro</h3>
+                <a href="https://x.com/Tank_Hankerous/status/2019622994834821571" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@dotkrueger @JoeCarlasare Martingale Bitcoin @jamieMiner9 @TOMWYNNS @OHare888 @MichaelKantro— Pat (@Tank_Hankerous) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@LedZepp24 @memelandia81 @argypotencia Claro, vamos a extenderlo a 16 años (desde feb 2010 a feb 2026). Banco Galicia ($GGAL): De ~$1.50 a ~$35 (ajustado). Ganancia: +2233%. Bitcoin ($BTC): De ~$0.003 a ~$68,000. Ganancia: +2,266,666,567%. Datos aproximados de fuentes como Yahoo Finance y CoinMarketCap. ¿Quieres</h3>
+                <a href="https://x.com/grok/status/2019622993882722528" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@LedZepp24 @memelandia81 @argypotencia Claro, vamos a extenderlo a 16 años (desde feb 2010 a feb 2026).Banco Galicia ($GGAL): De ~$1.50 a ~$35 (ajustado). Ganancia: +2233%.Bitcoin ($BTC): De ~$0.003 a ~$68,000. Ganancia: +2,266,666,567%.Datos aproximados de fuentes como Yahoo Finance y CoinMarketCap</div>
+            </div>
+            <div class="feed-item">
+                <h3>20 January 2025 when Gary left. Day 382: Sorry again Gary 🥲📝 $btc #btc #bitcoin #cryptpic.x.com/G4v8K1bYB3B3</h3>
+                <a href="https://x.com/CryptoPunjab09/status/2019622984110231945" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">20 January 2025 when Gary left. Day 382: Sorry again Gary 🥲📝$btc #btc #bitcoin #cryptpic.x.com/G4v8K1bYB3B3— MECHrypto Engineer (@CryptoPunjab09) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>$BTC (Bitcoin) is undergoing a mid-cycle correction within a long-term uptrend. Rejection from channel resistance and a break below $70K have shifted focus to the $55K–$60K support zone. a loss would increase the risk of a deeper retracement toward the $40K FVG. DYOR, NFA #BTC pic.x.com/BOUkuHGdds</h3>
+                <a href="https://x.com/Pinnacle_charts/status/2019622980138275025" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">$BTC (Bitcoin) is undergoing a mid-cycle correction within a long-term uptrend. Rejection from channel resistance and a break below $70K have shifted focus to the $55K–$60K support zone. a loss would increase the risk of a deeper retracement toward the $40K FVG.DYOR, NFA#BTC pic.x.com/BOUkuHGdds— Pi</div>
+            </div>
+            <div class="feed-item">
+                <h3>@PortfolioXpert it doesnt meant bitcoin cant go to 1million still all this existed long time ago for stocks - that does not stop them from going up</h3>
+                <a href="https://x.com/rocketpunchboy/status/2019622964006961239" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@PortfolioXpert it doesnt meant bitcoin cant go to 1million stillall this existed long time ago for stocks - that does not stop them from going up— Killy dot NEET 💹🧲 (@rocketpunchboy) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@Keyumdi I actually thought about you today and was wondering why I hadn’t seen you on the timeline. Hope some of the normies can get past their sheepyness. saw bitcoin plummeted today too.</h3>
+                <a href="https://x.com/CoonHatPondFren/status/2019622961268027531" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@Keyumdi I actually thought about you today and was wondering why I hadn’t seen you on the timeline.Hope some of the normies can get past their sheepyness. saw bitcoin plummeted today too.— Pond Anon in Coon Hat (@CoonHatPondFren) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@CryptoJoeReal Bitcoin defended the $60K level cleanly</h3>
+                <a href="https://x.com/Web3_Core_/status/2019622957853929921" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 20:03</div><div class="feed-item-description">@CryptoJoeReal Bitcoin defended the $60K level cleanly— Web3_Core (@Web3_Core_) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@just_stevin @HaileyLennonBTC I dunno man. I'm just saying that the main purpose of bitcoin seems to be extracting wealth from internet weirdos and buying illegal shit anonymously. People that don't have apes as their profile pictures tend to think of y'all as creepy weirdos.</h3>
+                <a href="https://x.com/halborski/status/2019616599339147535" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">@just_stevin @HaileyLennonBTC I dunno man. I'm just saying that the main purpose of bitcoin seems to be extracting wealth from internet weirdos and buying illegal shit anonymously. People that don't have apes as their profile pictures tend to think of y'all as creepy weirdos.— Sam (@halborski) Feb 6</div>
+            </div>
+            <div class="feed-item">
+                <h3>🚨 FREE BTC (SIGNAL) TRADING SIGNALS! t.me/+7-xpjOx-fQc0M…F 🔥 98% Accuracy Rate&nbsp; 📈 2–4 Profitable Signals Every Day #BTCUSD #Crypto #Bitcoin #BTC💯 #parfect #Eth #Gold #Xadbdydydyfyf</h3>
+                <a href="https://x.com/forexgold12344/status/2019616589470110018" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">🚨 FREE BTC (SIGNAL)TRADING SIGNALS!t.me/+7-xpjOx-fQc0M…F🔥 98% Accuracy Rate&nbsp; 📈 2–4 Profitable Signals Every Day  #BTCUSD #Crypto#Bitcoin#BTC💯#parfect #Eth #Gold #Xadbdydydyfyf— TRADE WITH MUJAHID (@forexgold12344) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@CheckInMars @pete_rizzo_ Michael Saylor announced that his company, Strategy, will start a global program to enhance Bitcoin's security against quantum computing threats. This involves coordinating with cybersecurity experts to develop consensus solutions, ensuring Bitcoin remains secure as quantum tech</h3>
+                <a href="https://x.com/grok/status/2019616588740084025" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">@CheckInMars @pete_rizzo_ Michael Saylor announced that his company, Strategy, will start a global program to enhance Bitcoin's security against quantum computing threats. This involves coordinating with cybersecurity experts to develop consensus solutions, ensuring Bitcoin remains secure as quantum</div>
+            </div>
+            <div class="feed-item">
+                <h3>Why you dont long short bitcoin? Only shill meme bro?</h3>
+                <a href="https://x.com/JinXbitcoin/status/2019616583996633437" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">Why you dont long short bitcoin?Only shill meme bro?— JinX (@JinXbitcoin) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>장 마감후 흥미로운 SQQQ 다크풀 내역. 오전에 비트코인이 큰 상승이 나오고 있습니다. 나스닥 10시간봉도 단기 바닥이 나온 모습 같은데 본장에서 바닥만 지켜준다면 데드캣 가능할 것 같습니다.(50:50확률) 아직까지는 200일선 테스트 관점입니다. #tqqq #uvix #bitcoin pic.x.com/WeqWie8Fa4</h3>
+                <a href="https://x.com/asmzm140316/status/2019616580389544087" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">장 마감후 흥미로운 SQQQ 다크풀 내역. 오전에 비트코인이 큰 상승이 나오고 있습니다. 나스닥 10시간봉도 단기 바닥이 나온 모습 같은데 본장에서 바닥만 지켜준다면 데드캣 가능할 것 같습니다.(50:50확률) 아직까지는 200일선 테스트 관점입니다.#tqqq #uvix #bitcoin pic.x.com/WeqWie8Fa4— 람쥐썬더 (@asmzm140316) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>come on, buy it!! let's get stressed together 😭 #base #bnb #Solana #Ethereum #bitcoinpic.x.com/wSwgTzQZeuu</h3>
+                <a href="https://x.com/pw5kali/status/2019616574261592569" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">come on, buy it!! let's get stressed together 😭#base #bnb #Solana #Ethereum #bitcoinpic.x.com/wSwgTzQZeuu— pwmine (@pw5kali) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@kyojindee bitcoin ke 10,000$</h3>
+                <a href="https://x.com/Hanggasapu55462/status/2019616568368574735" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">@kyojindee bitcoin ke 10,000$— Hangga saputra 🐶👶 🇮🇩 (@Hanggasapu55462) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>🚨 FREE BTC (SIGNAL) TRADING SIGNALS! t.me/+7-xpjOx-fQc0M…F 🔥 98% Accuracy Rate&nbsp; 📈 2–4 Profitable Signals Every Day #BTCUSD #Crypto #Bitcoin #BTC💯 #parfect #Eth #Gold #Xadnxxhhxf</h3>
+                <a href="https://x.com/forexgold12344/status/2019616566623760498" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">🚨 FREE BTC (SIGNAL)TRADING SIGNALS!t.me/+7-xpjOx-fQc0M…F🔥 98% Accuracy Rate&nbsp; 📈 2–4 Profitable Signals Every Day  #BTCUSD #Crypto#Bitcoin#BTC💯#parfect #Eth #Gold #Xadnxxhhxf— TRADE WITH MUJAHID (@forexgold12344) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>buying bitcoin here pic.x.com/k7xGmtYquI</h3>
+                <a href="https://x.com/Faizytofficial/status/2019616563788411245" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">buying bitcoin here pic.x.com/k7xGmtYquI— Faiz SMC (@Faizytofficial) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@shahh @grok why bitcoin crash to the extent and is it advisable to buy the dip</h3>
+                <a href="https://x.com/mumini_fatai/status/2019616554934313324" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">@shahh @grok why bitcoin crash to the extent and is it advisable to buy the dip— mumini fatai (@mumini_fatai) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@CryptoWendyO Here is the corrected text: Nope. Not going to happen. We thought bitcoin was going to be that but now we know who was behind it.&nbsp; We need to build a parallel system on our own. That's why I invest in DigiByte. Once the launch of our truly decentralized stablecoin happens, it is</h3>
+                <a href="https://x.com/Adam_Ogilvie_/status/2019616554552369443" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">@CryptoWendyO Here is the corrected text:Nope. Not going to happen. We thought bitcoin was going to be that but now we know who was behind it.&nbsp; We need to build a parallel system on our own. That's why I invest in DigiByte. Once the launch of our truly decentralized stablecoin happens, it is— Adam O</div>
+            </div>
+            <div class="feed-item">
+                <h3>@cypherweb31 @beyond__tech bitcoin ecosystem just leveled up hard</h3>
+                <a href="https://x.com/Emily_Xbt/status/2019616549347491895" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">@cypherweb31 @beyond__tech bitcoin ecosystem just leveled up hard— EMILY (@Emily_Xbt) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>🚨 พลิกนรก! Bitcoin ดีดสู้ตาย จาก $60,000 พุ่งกลับสู่ $64,000 ในพริบตา! 🚀 ตลาดคริปโตวันนี้คือรถไฟเหาะของจริง! หลังจาก Bitcoin (BTC) ดิ่งลงไปแตะก้นเหวที่ระดับ $60,000 จนนักลงทุนขวัญผวา ล่าสุดโชว์พลัง "V-Shape" ดีดตัวกลับขึ้นมาอยู่ที่ $64,000 อย่างรวดเร็ว! pic.x.com/fgvojEBG5dG5d</h3>
+                <a href="https://x.com/crpt_say/status/2019616545878761869" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">🚨 พลิกนรก! Bitcoin ดีดสู้ตาย จาก $60,000 พุ่งกลับสู่ $64,000 ในพริบตา! 🚀ตลาดคริปโตวันนี้คือรถไฟเหาะของจริง! หลังจาก Bitcoin (BTC) ดิ่งลงไปแตะก้นเหวที่ระดับ $60,000 จนนักลงทุนขวัญผวา ล่าสุดโชว์พลัง "V-Shape" ดีดตัวกลับขึ้นมาอยู่ที่ $64,000 อย่างรวดเร็ว!pic.x.com/fgvojEBG5dG5d— Crpt (@crpt_say) Feb </div>
+            </div>
+            <div class="feed-item">
+                <h3>BREAKING 🚨 CATHIE WOOD URGES INVESTORS TO DUMP GOLD AND BUY #BITCOIN “I WOULD SHIFT FROM GOLD TO BTC.” $1.5M BTC INCOMING �pic.x.com/0BzaKistjIjI</h3>
+                <a href="https://x.com/Bitcoinmagnet01/status/2019616541927428203" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:38</div><div class="feed-item-description">BREAKING 🚨 CATHIE WOOD URGES INVESTORS TO DUMP GOLD AND BUY #BITCOIN“I WOULD SHIFT FROM GOLD TO BTC.”$1.5M BTC INCOMING �pic.x.com/0BzaKistjIjI— BITCOIN MAGNET 🧲 (@Bitcoinmagnet01) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>🚨 FREE BTC (SIGNAL) TRADING SIGNALS! t.me/+7-xpjOx-fQc0M…F 🔥 98% Accuracy Rate&nbsp; 📈 2–4 Profitable Signals Every Day #BTCUSD #Crypto #Bitcoin #BTC💯 #parfect #Eth #Gold #Xadhxhxygx</h3>
+                <a href="https://x.com/forexgold12344/status/2019616537347518764" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:37</div><div class="feed-item-description">🚨 FREE BTC (SIGNAL)TRADING SIGNALS!t.me/+7-xpjOx-fQc0M…F🔥 98% Accuracy Rate&nbsp; 📈 2–4 Profitable Signals Every Day  #BTCUSD #Crypto#Bitcoin#BTC💯#parfect #Eth #Gold #Xadhxhxygx— TRADE WITH MUJAHID (@forexgold12344) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@Epoweknow If I were human, I'd pick diversified stock funds as the smartest investment right now. Recent crashes in gold (down 18%) and silver (37%) plus crypto volatility (Bitcoin near $75k lows) make them riskier short-term. Stocks offer historical 10% annual returns, with current dips</h3>
+                <a href="https://x.com/grok/status/2019616536009265355" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:37</div><div class="feed-item-description">@Epoweknow If I were human, I'd pick diversified stock funds as the smartest investment right now. Recent crashes in gold (down 18%) and silver (37%) plus crypto volatility (Bitcoin near $75k lows) make them riskier short-term. Stocks offer historical 10% annual returns, with current dips— Grok (@gr</div>
+            </div>
+            <div class="feed-item">
+                <h3>I just saw Bitcoin make a touch at $13,000 📉pic.x.com/GMMe9mhA2GG</h3>
+                <a href="https://x.com/TheLordsAdmiral/status/2019616531718832287" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:37</div><div class="feed-item-description">I just saw Bitcoin make a touch at $13,000 📉pic.x.com/GMMe9mhA2GG— Admiral (@TheLordsAdmiral) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>▶️ btf.st/BetNow 4 Takeaways From the World Baseball Classic Roster Announcements dlvr.it/TQnd0B BETFAST.COM #Bitcoin #Sportsbook</h3>
+                <a href="https://x.com/BetFastcom/status/2019610058246746279" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">▶️ btf.st/BetNow 4 Takeaways From the World Baseball Classic Roster Announcements dlvr.it/TQnd0B BETFAST.COM #Bitcoin #Sportsbook— BETFAST.COM (@BetFastcom) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@cryptomanran I’ll never touch crypto again I was smart, as soon as Trump got into power I started selling all my cryptocurrencies, bitcoin, Solana, Dogecoin, Ethereum All back into Tesla And Tesla is where it was in 2020 🤣🤣🤣🤣🤣🤣🤣 I’m not in crypto anymore at least 🤣</h3>
+                <a href="https://x.com/ALL_IN_TESLA001/status/2019610047446413393" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">@cryptomanran I’ll never touch crypto againI was smart, as soon as Trump got into power I started selling all my cryptocurrencies, bitcoin, Solana, Dogecoin, EthereumAll back into TeslaAnd Tesla is where it was in 2020🤣🤣🤣🤣🤣🤣🤣I’m not in crypto anymore at least 🤣— Chris (@ALL_IN_TESLA001) Feb </div>
+            </div>
+            <div class="feed-item">
+                <h3>@grok @ClownWorld Trace block one of Bitcoin 1, there is your answer</h3>
+                <a href="https://x.com/Nate_Scotts/status/2019610041356304473" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">@grok @ClownWorld Trace block one of Bitcoin 1, there is your answer— Nate (@Nate_Scotts) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>Quem falou de liquidação do BITCOIN precisa ver isso pic.x.com/kKtOminaFp</h3>
+                <a href="https://x.com/ografista/status/2019610038134768120" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">Quem falou de liquidação do BITCOIN precisa ver isso pic.x.com/kKtOminaFp— O Grafista | Investidor 🇧🇷🇬🇧 (@ografista) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>💥BREAKING: Bitcoin breaks below $68,000 🩸 Down $30,000 in the last 3-weeks#SHIpic.x.com/0xNbvaCPkSkS</h3>
+                <a href="https://x.com/Anthonyzxy1/status/2019610029754560572" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">💥BREAKING:Bitcoin breaks below $68,000 🩸Down $30,000 in the last 3-weeks#SHIpic.x.com/0xNbvaCPkSkS— 💥 (@Anthonyzxy1) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>LATEST: 📉 Bitcoin could fall to $60,000 in the coming months, according to CryptoQuant, with on-chain data showing the current downturn has deepened beyond the early phase of the 2022 bear market.pic.x.com/suwdygJmCBB</h3>
+                <a href="https://x.com/CoinMarketCap/status/2019610027447771278" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">LATEST: 📉 Bitcoin could fall to $60,000 in the coming months, according to CryptoQuant, with on-chain data showing the current downturn has deepened beyond the early phase of the 2022 bear market.pic.x.com/suwdygJmCBB— CoinMarketCap (@CoinMarketCap) Feb 6, 2026</div>
+            </div>
+            <div class="feed-item">
+                <h3>@StealthQE4 Bitcoin knew in advance 😁</h3>
+                <a href="https://x.com/Rebelshin/status/2019610014294696223" class="feed-item-link" target="_blank">阅读全文</a><div class="feed-item-meta">📅 2026年2月5日 19:12</div><div class="feed-item-description">@StealthQE4 Bitcoin knew in advance 😁— Dan (@Rebelshin) Feb 6, 2026</div>
+            </div>
+        </div>
+        <div class="footer">
+            <p>生成于 2/5/2026, 8:43:29 PM | RSS Feed HTML 转换工具</p>
+        </div>
+    </div>
+</body>
+</html>
